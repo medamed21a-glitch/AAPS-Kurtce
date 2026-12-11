@@ -119,7 +119,7 @@ kotlin {
                 implementation(libs.com.squareup.okhttp3.okhttp)
 
                 // Everything here was `api` on the old android library, so it must stay exported.
-                api(libs.androidx.datastore.preferences.core)
+                api(libs.androidx.datastore.preferences)
                 api(libs.jetbrains.compose.runtime)
 
                 // Protection
