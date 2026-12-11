@@ -260,11 +260,5 @@ if (isMaster() && !gitAllCommitted) {
 
 
 
-configurations.all {
-    resolutionStrategy {
-        force("androidx.datastore:datastore-core:1.3.0")
-        force("androidx.datastore:datastore-preferences-core:1.3.0")
-        exclude(group = "androidx.datastore", module = "datastore-preferences")
-        exclude(group = "androidx.datastore", module = "datastore-preferences-android")
-    }
+
 }
