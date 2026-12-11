@@ -127,6 +127,7 @@ kotlin {
                 // Logger
                 implementation(libs.org.slf4j.api)
                 implementation(libs.com.github.tony19.logback.android)
+api(libs.androidx.datastore.preferences)
             }
         }
 
