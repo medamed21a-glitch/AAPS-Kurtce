@@ -106,8 +106,6 @@ kotlin {
             dependencies {
                 // OkHttp on Android, the engine the app already ships.
                 implementation(libs.io.ktor.client.okhttp)
-            }
-            dependencies {
                 implementation(project(":core:data"))
                 implementation(project(":core:interfaces"))
                 implementation(libs.kotlinx.datetime)
@@ -119,16 +117,15 @@ kotlin {
                 implementation(libs.com.squareup.okhttp3.okhttp)
 
                 // Everything here was `api` on the old android library, so it must stay exported.
-                api(libs.androidx.datastore.preferences)
+                api(libs.androidx.datastore.preferences.core)
+                api(libs.androidx.datastore.preferences) // Required for preferencesDataStore on Android
                 api(libs.jetbrains.compose.runtime)
 
                 // Protection
                 implementation(libs.androidx.biometric)
-api("androidx.datastore:datastore-preferences:1.3.0")
                 // Logger
                 implementation(libs.org.slf4j.api)
                 implementation(libs.com.github.tony19.logback.android)
-api(libs.androidx.datastore.preferences)
             }
         }
 
@@ -163,4 +160,3 @@ api(libs.androidx.datastore.preferences)
         }
     }
 }
-
