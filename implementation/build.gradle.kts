@@ -124,6 +124,7 @@ kotlin {
 
                 // Protection
                 implementation(libs.androidx.biometric)
+api("androidx.datastore:datastore-preferences:1.3.0")
                 // Logger
                 implementation(libs.org.slf4j.api)
                 implementation(libs.com.github.tony19.logback.android)
