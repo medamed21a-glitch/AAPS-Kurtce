@@ -35,7 +35,6 @@ fun isMaster(): Boolean = !Versions.appVersion.contains("-")
 val gitBuild = providers.gitDescribe()
 val gitAllCommitted = providers.gitAllCommitted()
 
-
 /**
  * Which module owns which string names, generated rather than hand written.
  *
@@ -58,8 +57,8 @@ androidComponents {
         variant.sources.kotlin?.addGeneratedSourceDirectory(generateAppStringOwners, GenerateStringOwnerRegistryTask::outputDir)
     }
 }
-android {
 
+android {
     namespace = "app.aaps"
 
     defaultConfig {
@@ -129,21 +128,10 @@ android {
         resValues = true
     }
 
-
     sourceSets {
         getByName("aapsclient2") { kotlin.directories.add("src/aapsclient/kotlin") }
         getByName("aapsclient3") { kotlin.directories.add("src/aapsclient/kotlin") }
 
-        // Instrumented tests that drive one pump, added only where that pump is in the build. An e2e
-        // test for a Dana emulator has nothing to test without :pump:dana:danar, so it should not compile
-        // there - and before this it did not compile for a follower either, it just failed unnoticed
-        // because CI only builds `full`: :app:compileAapsclientDebugAndroidTestKotlin was red on dev
-        // with "Unresolved reference 'dana'".
-        //
-        // Keyed on the module being in settings.gradle, the same single source of truth the driver
-        // dependencies above are derived from, so removing a pump takes its tests with it. Dana R and
-        // Dana RS are separate keys so either one can be removed alone; `dana/common` holds the base
-        // class both use and needs only :pump:dana:common.
         val pumpTestSources = mapOf(
             ":pump:carelevo" to "src/androidTestPumps/carelevo/kotlin",
             ":pump:dana:common" to "src/androidTestPumps/dana/common/kotlin",
@@ -162,11 +150,6 @@ android {
     }
 }
 
-allprojects {
-    repositories {
-    }
-}
-
 dependencies {
     implementation(project(":shared:impl"))
     implementation(project(":core:data"))
@@ -177,8 +160,6 @@ dependencies {
     implementation(project(":core:utils"))
     implementation(project(":core:ui"))
     implementation(project(":ui"))
-    // The shell carries the navigation graph and, with it, the feature plugins - as `api`, so the DI
-    // graph built here still sees every plugin that self-registers into the plugin map.
     implementation(project(":appshell"))
     implementation(project(":implementation"))
     implementation(project(":database:impl"))
@@ -186,21 +167,6 @@ dependencies {
     implementation(project(":pump:virtual"))
     implementation(project(":workflow"))
 
-    // Pump drivers — only for full + pumpcontrol flavors. Derived from the :pump:* modules included
-    // in settings.gradle (single source of truth) minus one exception:
-    //  - :pump:virtual is @AllConfigs (all flavors) and is wired above as a plain implementation,
-    //    so listing it again per flavor would declare it twice for different configurations.
-    // buildFile.exists() skips the phantom :pump:omnipod and :pump:dana containers Gradle
-    // auto-creates from the nested :pump:omnipod:* and :pump:dana:* includes (they have no build
-    // script / no consumable variant).
-    //
-    // Support modules nested under a driver (:pump:combov2:comboctl, :pump:omnipod:common,
-    // :pump:dana:common, and the :protocol and :emulator modules of carelevo, equil and the Dana
-    // drivers) need NO exception. They arrive transitively through their driver anyway, and naming
-    // the same project path twice resolves to one node in the graph rather than two copies -
-    // verified by building an APK with comboctl un-excluded. Keeping
-    // them out of this list would only be tidiness, and it is tidiness that has to be maintained by
-    // hand every time a module is added.
     val pumpExclusions = setOf(":pump:virtual")
     rootProject.subprojects
         .filter { it.path.startsWith(":pump:") && it.path !in pumpExclusions && it.buildFile.exists() }
@@ -215,22 +181,13 @@ dependencies {
     testImplementation(project(":shared:tests"))
     androidTestImplementation(project(":shared:tests"))
     androidTestImplementation(libs.androidx.test.rules)
-    // UiAutomator for the in-process E2E UI test (app/src/androidTest/.../e2e). Drives the real
-    // Compose UI via the accessibility bridge.
     androidTestImplementation(libs.androidx.test.uiautomator)
-    // Initializes WorkManager for instrumented tests (BaseTestApp), since the production
-    // Configuration.Provider/manifest initializer do not apply under the test application.
     androidTestImplementation(libs.androidx.work.testing)
     androidTestImplementation(libs.org.skyscreamer.jsonassert)
     androidTestImplementation(libs.kotlinx.coroutines.test)
-    // Rhino is needed by the openAPS adapter test fixtures under app/src/androidTest
-    // (these files reference org.mozilla.javascript.* classes directly).
     androidTestImplementation(libs.org.mozilla.rhino)
 
     debugImplementation(libs.com.squareup.leakcanary.android)
-
-
-
 
     // MainApp
     implementation(libs.com.uber.rxdogtag2.rxdogtag)
@@ -240,25 +197,16 @@ dependencies {
     api(libs.jetbrains.androidx.compose.navigation)
 }
 
-
 println("-------------------")
 println("isMaster: ${isMaster()}")
 val gitAvailable = providers.gitAvailable()
 println("gitAvailable: $gitAvailable")
 println("allCommitted: $gitAllCommitted")
 println("-------------------")
+
 if (!gitAvailable) {
     throw GradleException("GIT system is not available. On Windows try to run Android Studio as an Administrator. Check if GIT is installed and Studio have permissions to use it")
 }
 if (isMaster() && !gitAllCommitted) {
     throw GradleException("There are uncommitted changes. Clone sources again as described in wiki and do not allow gradle update")
-}
-
-
-
-
-
-
-
-
 }
