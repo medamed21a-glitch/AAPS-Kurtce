@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="next">Pêşve</string>
+    <string name="set">Danîn</string>
+    <string name="select">Hilbijartin</string>
+    <string name="cancel">Betal kirin</string>
+    <string name="ok">Baş e</string>
+    <string name="yes">Erê</string>
+    <string name="no">Na</string>
+</resources>
