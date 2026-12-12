@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_r1_code">Bîranîna R1</string>
+    <string name="alert_r2_code">Bîranîna R2</string>
+    <string name="alert_r3_code">Bîranîna R3</string>
+    <string name="alert_r4_code">Bîranîna R4</string>
+    <string name="alert_r7_code">Bîranîna R7</string>
+    <string name="alert_w31_code">Hişyariya W31</string>
+    <string name="alert_w32_code">Hişyariya W32</string>
+    <string name="alert_w33_code">Hişyariya W33</string>
+    <string name="alert_w34_code">Hişyariya W34</string>
+    <string name="alert_w36_code">Hişyariya W36</string>
+    <string name="alert_w38_code">Hişyariya W38</string>
+    <string name="alert_w39_code">Hişyariya W39</string>
+    <string name="alert_m20_code">Baldarî M20</string>
+    <string name="alert_m21_code">Baldarî M21</string>
+    <string name="alert_m22_code">Baldarî M22</string>
+    <string name="alert_m23_code">Baldarî M23</string>
+    <string name="alert_m24_code">Baldarî M24</string>
+    <string name="alert_m25_code">Baldarî M25</string>
+    <string name="alert_m26_code">Baldarî M26</string>
+    <string name="alert_m27_code">Baldarî M27</string>
+    <string name="alert_m28_code">Baldarî M28</string>
+    <string name="alert_m29_code">Baldarî M29</string>
+    <string name="alert_m30_code">Baldarî M30</string>
+    <string name="alert_e6_code">Çewtî E6</string>
+    <string name="alert_e10_code">Çewtî E10</string>
+    <string name="alert_e13_code">Çewtî E13</string>
+</resources>

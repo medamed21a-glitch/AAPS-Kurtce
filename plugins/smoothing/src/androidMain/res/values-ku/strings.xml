@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exponential_smoothing_name">Nermkirina eksponensiyal</string>
+    <string name="description_exponential_smoothing">"Algorîtma nermkirina eksponensiyal a pileya duyem"</string>
+    <string name="avg_smoothing_name">Nermkirina navîn</string>
+    <string name="description_avg_smoothing">"Algorîtma nermkirina navîn; nirxa herî nû bandorê nabîne"</string>
+    <string name="no_smoothing_name">Bê nermkirin</string>
+    <string name="description_no_smoothing">"Dema ku daneyên we jixwe hatibin parzûnkirin, mînak ji BYODA G6, vê yekê bikar bîne."</string>
+    <string name="UKF_name">Parzûna Kalman a bê-bîhn</string>
+    <string name="description_UKF">"Algorîtmayek pêşketî bi sazkirina otomatîk a deng û nermkirina RTS."</string>
+</resources>

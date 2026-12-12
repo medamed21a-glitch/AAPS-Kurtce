@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_calibration_name">Kalîbrasyon tune</string>
+    <string name="description_no_calibration">"Ti sererastkirina kalîbrasyonê nehatiye sepandin. Nirxên sensörê wekî xwe tên bikaranîn. Dema ku sensör ji fabrîkayê ve hatibe kalîbrekirin û rast be, vê yekê bikar bîne."</string>
+    <string name="linear_calibration_name">Kalîbrasyona xêzî</string>
+    <string name="description_linear_calibration">"Sererastkirina kalîbrasyona xêzî ya ji bo her sensörê (kirêş û ofset), ku ji tomarên testa xwînê bi tiliyê tê hesabkirin. Tomarên nêzîkî zêdetir tên hesibandin. Sererastkirin piştî destpêka danişîna sensora niha tê sepandin; 2 saetên yekem ên germbûnê tên derxistin."</string>
+    <string name="sensor_change_detected_text">Dibe ku sensör li %1$s hatibe guhertin. Wekî sensora nû tomar bike?</string>
+    <string name="sensor_change_detected_action">Guhertina sensörê tomar bike</string>
+    <string name="cal_status_no_session">Ji bo çalakkirina kalîbrasyonê guhertina sensörê tomar bike.</string>
+    <string name="cal_status_warmup">Sensör tê germkirin — kalîbrasyon piştî %1$s çalak dibe.</string>
+    <string name="cal_status_need_more_entries">Herî kêm 2 tomarên testa xwînê bi tiliyê pêwîst in (niha %1$d).</string>
+    <string name="cal_status_unsafe_fit">Lihevanîn ji navbera ewlehiyê derket — kalîbrasyon nehat sepandin.</string>
+    <string name="cal_status_applied">Kalîbrasyon hat sepandin.</string>
+    <string name="cal_status_applied_offset_only">Kalîbrasyona tenê bi ofsetê hat sepandin — ji bo kirêşê navbera nirxên sensörê pir teng e.</string>
+    <string name="cal_status_applied_slope_clamped">Kalîbrasyon hat sepandin — kirêş ji bo ewlehiyê hat sînordarkirin. Ji bo rakirina vê sînorê tomarên zêdetir zêde bike.</string>
+    <string name="cal_slope_offset">Kirêş %1$.2f, sererastkirina navîn %2$s</string>
+    <string name="cal_session_started">Danişîn dest pê kir: %1$s</string>
+    <string name="cal_mark_sensor_change_now">Guhertina sensörê tomar bike</string>
+    <string name="cal_add_calibration">Kalîbrasyonê lê zêde bike</string>
+    <string name="cal_entries_header">Tomarên testa xwînê bi tiliyê (%1$d)</string>
+    <string name="cal_no_entries">Hêj tomarên testa xwînê bi tiliyê tune.</string>
+    <string name="cal_entry_pair">Testa xwînê bi tiliyê %1$s → sensör %2$s (Δ %3$s)</string>
+    <string name="cal_chart_entry_readout">Tomar %1$d/%2$d · %3$s · sensör %4$s → glukoz %5$s</string>
+</resources>

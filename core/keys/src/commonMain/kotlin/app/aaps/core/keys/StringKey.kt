@@ -78,6 +78,8 @@ enum class StringKey(
             "bg" to "Български",
             "ru" to "Русский",
             "he" to "עברית",
+            "ckb" to "Soranî",
+            "ku" to "Kurmancî",
             "ko" to "한국어",
             "zh_TW" to "繁體中文",
             "zh_CN" to "简体中文"

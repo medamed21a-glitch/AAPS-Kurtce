@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_r7_description"><![CDATA[Mîqdar: <b>%1$d%%</b>\nDem: <b>%2$s saet</b>]]></string>
+    <string name="alert_w31_description"><![CDATA[Naveroka kartûşê: <b>%1$s U</b>]]></string>
+    <string name="alert_w32_description">Bateriyê biguherîne.</string>
+    <string name="alert_w33_description">Dem/dîrokê saz bike.</string>
+    <string name="alert_w34_description">Bi xizmeta piştgiriyê ya Accu-Chek re têkilî dayne.</string>
+    <string name="alert_w36_description"><![CDATA[Mîqdar: <b>%1$d%%</b><br/>Dem: <b>%2$s saet</b>]]></string>
+    <string name="alert_w38_description"><![CDATA[Hatiye bernîşankirin: <b>%1$s U</b><br/>Hatiye dayîn: <b>%2$s U</b>]]></string>
+    <string name="alert_m20_description">Kartûşê têxe.</string>
+    <string name="alert_m21_description">Kartûşê biguherîne.</string>
+    <string name="alert_m22_description">Bateriyê biguherîne.</string>
+    <string name="alert_m23_description">Xweberî girtin — pompa rawestiya.</string>
+    <string name="alert_m24_description">Girtin.</string>
+    <string name="alert_m25_description">Dema deynê qediya — xebat xelas bû.</string>
+    <string name="alert_m26_description">Guhertina kartûşê nehat temamkirin.</string>
+    <string name="alert_m27_description">Daxistina daneyan ji nû ve bide destpêkirin.</string>
+    <string name="alert_m28_description">Demjimêra moda rawestandinê qediya.</string>
+    <string name="alert_m29_description">Cureya bateriyê saz bike.</string>
+    <string name="alert_m30_description">Cureya kartûşê saz bike.</string>
+    <string name="alert_e6_description">Baterî û kartûşê biguherîne.</string>
+    <string name="alert_e10_description">Kartûşê biguherîne.</string>
+    <string name="alert_e13_description">Zimanê biguherîne.</string>
+</resources>

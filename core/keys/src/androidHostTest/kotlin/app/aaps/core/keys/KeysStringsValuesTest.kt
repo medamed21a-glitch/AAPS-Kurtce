@@ -25,6 +25,12 @@ class KeysStringsValuesTest {
     }
 
     @Test
+    fun `Kurdish languages are included in the language list`() {
+        assertThat(StringKey.GeneralLanguage.entries["ckb"]).isEqualTo(TextRef.Literal("Soranî"))
+        assertThat(StringKey.GeneralLanguage.entries["ku"]).isEqualTo(TextRef.Literal("Kurmancî"))
+    }
+
+    @Test
     fun `Hebrew is found by its current language code`() {
         assertThat(KeysStringsValues.textOf("lang_default", "he")).isEqualTo("ברירת המחדל של המערכת")
         assertThat(KeysStringsValues.textOf("lang_default", "he-IL")).isEqualTo("ברירת המחדל של המערכת")

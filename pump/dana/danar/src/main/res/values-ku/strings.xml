@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unsupported_action_in_pump">Ev kiryar di pompê de nayê piştgirîkirin. Tenê UI ya AAPS-ê bikar bîne!</string>
+    <string name="waiting_1_minute">Berî hewildana girêdanê ya nû %1$d/%2$d çirke tê bendê</string>
+</resources>

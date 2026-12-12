@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_r1_title">Bolusê bide</string>
+    <string name="alert_r2_title">Bolus nehate dayîn</string>
+    <string name="alert_r3_title">Saeta alarmê</string>
+    <string name="alert_r4_title">Seta infûzyonê biguherîne</string>
+    <string name="alert_r7_title">TBR qediya</string>
+    <string name="alert_w31_title">Kartûş kêm e</string>
+    <string name="alert_w32_title">Baterî kêm e</string>
+    <string name="alert_w33_title">Dem/dîrok nederbasdar e</string>
+    <string name="alert_w34_title">Dema garantiya xizmetê qediya</string>
+    <string name="alert_w36_title">TBR hate betal kirin</string>
+    <string name="alert_w38_title">Bolus hate betal kirin</string>
+    <string name="alert_w39_title">Hişyariya dema deynê</string>
+    <string name="alert_m20_title">Kartûş nehatiye têxistin</string>
+    <string name="alert_m21_title">Kartûş vala ye</string>
+    <string name="alert_m22_title">Baterî vala ye</string>
+    <string name="alert_m23_title">Xweberî girtin — pompa rawestiya</string>
+    <string name="alert_m24_title">Girtin</string>
+    <string name="alert_m25_title">Dema deynê qediya — xebat xelas bû</string>
+    <string name="alert_m26_title">Guhertina kartûşê nehat temamkirin</string>
+    <string name="alert_m27_title">Daxistina daneyan bi ser neket</string>
+    <string name="alert_m28_title">Demjimêra moda rawestandinê qediya</string>
+    <string name="alert_m29_title">Cureya bateriyê nehatiye mîhengkirin</string>
+    <string name="alert_m30_title">Cureya kartûşê nehatiye mîhengkirin</string>
+    <string name="alert_e6_title">Çewtiya mekanîkî</string>
+    <string name="alert_e10_title">Çewtiya paşvekişandinê</string>
+    <string name="alert_e13_title">Çewtiya zimanê</string>
+</resources>

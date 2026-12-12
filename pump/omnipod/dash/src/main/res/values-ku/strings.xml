@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omnipod_dash_pump_description">Girêdana pompê ji bo Omnipod Dash (modela nû ya bi Bluetooth û qapa derziya şîn). Piştî dagirtinê qapa derziya Podê ranegrê.</string>
+    <string name="omnipod_dash_overview_bluetooth_address">Navnîşana Bluetooth</string>
+    <string name="omnipod_dash_overview_firmware_version_value">Firmware %1$s / Bluetooth %2$s</string>
+    <string name="omnipod_dash_overview_bluetooth_connection_quality">Kalîteya girêdanê</string>
+    <string name="omnipod_dash_overview_delivery_status">Rewşa dayînê</string>
+    <string name="omnipod_dash_pod_activation_wizard_start_pod_activation_text">Podeke nû bi însulîna têr ji bo 3 rojan dagire.\n\nDi dema dagirtinê de li benda du bîpên ji Podê be. Ew nîşan didin ku herî kêm 80U hatiye têxistin. Piştî bihîstina her du bîpan jî, şîrînga dagirtinê bi tevahî vala bike.\n\nPiştî dagirtina Podê li <b>Pêş</b> bitikîne.\n\n<b>Têbînî:</b> niha qapa derziya Podê ranegrê.</string>
+    <string name="omnipod_dash_pod_activation_wizard_initialize_pod_text">Tê hewl dan ku Podê nû were cotkirin û amadekirin.\n\nPiştî ku pêvajoya destpêkirinê bi serkeftî qediya, dikarî li <b>Pêş</b> bitikînî.</string>
+    <string name="omnipod_dash_failed_to_connect">Girêdan bi ser neket</string>
+    <string name="omnipod_dash_found_too_many_pods">Podên pir hatin dîtin</string>
+    <string name="omnipod_dash_scan_failed">Skankirin bi ser neket</string>
+    <string name="omnipod_dash_generic_error">Çewtiya giştî: %1$s</string>
+    <string name="omnipod_dash_connection_lost">Girêdan winda bû</string>
+    <string name="omnipod_common_alert_delivery_suspended">Dayîna însulînê hatiye rawestandin</string>
+    <string name="omnipod_dash_bolus_already_in_progress">Boluseke din niha tê dayîn</string>
+    <string name="omnipod_dash_not_enough_insulin">Di depoyê de însulîna mayî têr nîne</string>
+    <string name="unconfirmed_command">Fermana nepejirandî</string>
+    <string name="requested_by_user">Ji aliyê bikarhêner ve hat xwestin</string>
+    <string name="suspend_delivery_is_unconfirmed">Rawestandina dayînê nehat pejirandin! Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike û heke pêwîst be dayînê ji nû ve bidomîne.</string>
+    <string name="insulin_delivery_suspended">Dayîna însulînê rawestiyaye</string>
+    <string name="timezone_on_pod_is_different_from_the_timezone">Herêma demê ya Podê ji ya telefonê cuda ye. Rêjeya bazalê şaş e. Ji bo sererastkirinê profîlê biguherîne</string>
+    <string name="failed_to_set_the_new_basal_profile">Sazkirina profîla bazalê ya nû bi ser neket. Dayîn rawestiyaye</string>
+    <string name="setting_basal_profile_might_have_failed">Dibe ku sazkirina profîla bazalê bi ser neketibe. Dibe ku dayîn rawestiyabe! Rewşa Podê bi destan li dîmendera pompê nû bike û heke pêwîst be dayînê ji nû ve bidomîne.</string>
+    <string name="bolus_delivery_status_uncertain">Rewşa dayîna bolusê ne diyar e. Ji bo piştrastkirin an redkirinê rewşa Podê nû bike.</string>
+    <string name="smb_delivery_status_uncertain">Nekarî hate piştrastkirin ka SMB (%1$s) bi ser ket an na. Ji bo piştrastkirin an redkirina vê fermanê rewşa Podê nû bike.</string>
+    <string name="temp_basal_out_of_sync">Rewşa bazala demkî wekî ku dihat hêvîkirin nîne! Heke berê bazala demkî dimeşiya, hatiye betal kirin. Însulîna hatî dayîn û dîroka Podê kontrol bike</string>
+    <string name="checking_delivery_status">Rewşa dayînê tê kontrolkirin</string>
+    <string name="setting_temp_basal_might_have_basal_failed">Dibe ku sazkirina bazala demkî bi ser neketibe. Heke berê bazala demkî dimeşiya, hatiye betal kirin. Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike.</string>
+    <string name="cancel_temp_basal_result_is_uncertain">Encama betal kirina bazala demkî ne diyar e</string>
+    <string name="unconfirmed_resumedelivery_command_please_refresh_pod_status">Fermana domandina dayînê nehat pejirandin. Ji kerema xwe rewşa Podê nû bike</string>
+    <string name="cancelling_temp_basal_might_have_failed">Dibe ku betal kirina bazala demkî bi ser neketibe. Heke berê bazala demkî dimeşiya, dibe ku hatiye betal kirin. Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike.</string>
+</resources>

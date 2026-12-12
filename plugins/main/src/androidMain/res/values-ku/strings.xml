@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_history_browser">Dîroka çalakiyan</string>
+    <string name="sensor_label">Sensör</string>
+    <string name="insulin_label">Însulîn</string>
+    <string name="pb_label">Bateria pompê</string>
+    <string name="cannula">Kanûla</string>
+    <string name="patch_pump">Pompa-çam</string>
+    <string name="basal_shortname">BAZ</string>
+    <string name="description_persistent_notification">Agahdariyek domdar nîşan dide ku kurba we çi dike</string>
+    <string name="old_data">DANEYÊN KEVN</string>
+    <string name="notification_iob_short">%1$.1fU</string>
+</resources>

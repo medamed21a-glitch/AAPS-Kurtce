@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dialogs -->
+    <string name="confirmation">Pejirandin</string>
+
+    <!-- Events -->
+    <string name="bolus_delivering">%1$.2fU tê dayîn</string>
+    <string name="bolus_delivered_so_far">%1$.2fU / %2$.2fU hat dayîn</string>
+    <string name="bolus_delivered_successfully">Bolusa %1$.2fU bi serkeftî hat dayîn</string>
+
+    <!-- PumpPluginBase -->
+    <string name="pump_driver_changed">Ajokera pompayê hat guhertin.</string>
+
+    <!-- DateUtil -->
+    <string name="minago">%1$d deq berê</string>
+    <string name="secago">%1$d çirke berê</string>
+    <string name="min_plus">(+%1$d deq)</string>
+    <string name="sec_plus">(+%1$d çirke)</string>
+    <string name="minago_long">%1$d deqe berê</string>
+    <string name="hoursago">%1$.1f saet berê</string>
+    <string name="days_ago">%1$.1f roj berê</string>
+    <string name="days_ago_round">%1$.0f roj berê</string>
+    <plurals name="plurals_day_hour_ago">
+        <item quantity="one">%1$s roj û %2$s saet berê</item>
+        <item quantity="other">%1$s roj û %2$s saet berê</item>
+    </plurals>
+    <plurals name="plurals_hour_ago">
+        <item quantity="one">%1$s saet berê</item>
+        <item quantity="other">%1$s saet berê</item>
+    </plurals>
+    <plurals name="plurals_minute_ago">
+        <item quantity="one">niha</item>
+        <item quantity="other">%1$s deqe berê</item>
+    </plurals>
+    <string name="seconds_ago">çirke berê</string>
+    <string name="in_days">di nav %1$.0f rojan de</string>
+    <string name="in_days_round">di nav %1$.0f rojan de</string>
+    <string name="shorthour">sa</string>
+    <string name="days">roj</string>
+    <string name="hours">saet</string>
+    <string name="unit_minutes">deqe</string>
+    <string name="shortminute">deq</string>
+    <string name="time_remaining_h_m">%1$d saet û %2$d deq dimîne</string>
+    <string name="time_remaining_m">%1$d deq dimîne</string>
+    <string name="later_today">Îro paşê</string>
+    <string name="tomorrow">Sibê</string>
+    <string name="today">Îro</string>
+    <string name="yesterday">Duh</string>
+    <string name="values_with_dash">%1$s - %2$s</string>
+    <string name="values_with_comma">%1$s, %2$s</string>
+    <string name="values_with_slash">%1$s / %2$s</string>
+    <string name="value_with_detail">%1$s (%2$s)</string>
+    <string name="time_frame_hours_minutes">%1$d sa %2$d\'</string>
+    <string name="time_frame_minutes">%1$d\'</string>
+    <string name="time_frame_in_parentheses">(%1$s)</string>
+
+    <!-- Rx -->
+    <string name="connecting_for">Ji bo %1$d çirkeyan tê girêdan</string>
+    <string name="handshaking">Pêwendî tê damezrandin</string>
+    <string name="connected">Girêdayî</string>
+    <string name="authorized">Destûr hat dayîn</string>
+    <string name="disconnecting">Girêdan tê qutkirin</string>
+    <string name="waiting_for_disconnection">Li benda qutbûna girêdanê ye</string>
+
+    <!-- Custom Watchface -->
+    <string name="metadata_label_watchface_created_at">Dema afirandinê: %1$s</string>
+    <string name="metadata_label_watchface_author">Nivîskar: %1$s</string>
+    <string name="metadata_label_watchface_name">Nav: %1$s</string>
+    <string name="metadata_wear_import_filename">Navê pelê: %1$s</string>
+    <string name="metadata_label_plugin_version">Guhertoya pêvekê: %1$s</string>
+    <string name="metadata_label_watchface_name_version">Nav: %1$s (%2$s)</string>
+    <string name="metadata_label_watchface_infos">Agahî: %1$s</string>
+    <string name="pref_show_iob">IOB nîşan bide</string>
+    <string name="pref_show_detailed_iob">IOB-ya berfireh nîşan bide</string>
+    <string name="pref_show_cob">COB nîşan bide</string>
+    <string name="pref_show_delta">Delta nîşan bide</string>
+    <string name="pref_show_detailed_delta">Delta-ya berfireh nîşan bide</string>
+    <string name="pref_show_avgdelta">Delta-ya navîn nîşan bide</string>
+    <string name="pref_show_tempTarget">Armanca demkî nîşan bide</string>
+    <string name="pref_show_reservoir_level">Asta depoyê nîşan bide</string>
+    <string name="pref_show_phone_battery">Bateria telefonê nîşan bide</string>
+    <string name="pref_show_rig_battery">Bateria rigê nîşan bide</string>
+    <string name="pref_show_basal_rate">Rêjeya bazalê nîşan bide</string>
+    <string name="pref_show_loop_status">Rewşa Loop nîşan bide</string>
+    <string name="pref_show_bg">Glukozê nîşan bide</string>
+    <string name="pref_show_bgi">Bandora glukozê nîşan bide</string>
+    <string name="pref_show_direction_arrow">Tîra arasteyê nîşan bide</string>
+    <string name="pref_show_ago">Demê derbasbûyî nîşan bide</string>
+    <string name="pref_show_week_number">Hejmara hefteyê nîşan bide</string>
+    <string name="pref_show_date">Dîrokê nîşan bide</string>
+    <string name="pref_show_seconds">Çirkeyan nîşan bide</string>
+    <string name="pref_show_complication1">Komplikasyona 1 nîşan bide</string>
+    <string name="pref_show_complication2">Komplikasyona 2 nîşan bide</string>
+    <string name="pref_show_complication3">Komplikasyona 3 nîşan bide</string>
+    <string name="pref_show_complication4">Komplikasyona 4 nîşan bide</string>
+    <string name="pref_show_complication5">Komplikasyona 5 nîşan bide</string>
+    <string name="default_custom_watchface_comment">Dîmendera saetê ya standard. Ji bo çêkirina şablonekê li bişkoja DERXISTINA ŞABLONÊ bitikîne</string>
+    <string name="default_custom_watchface_external_comment">Dîmendera saetê ya standard bi dîmenderên derveyî ji bo şopîneran. Ji bo çêkirina şablonekê li bişkoja DERXISTINA ŞABLONÊ bitikîne</string>
+    <string name="wear_default_watchface">Dîmendera saetê ya standard</string>
+    <string name="wear_more_watchfaces">Dîmenderên din ên saetê</string>
+    <string name="temp_basal_absolute_rate">%1$.2f U/sa @%2$s %3$d/%4$d\'</string>
+    <string name="temp_basal_percent_rate">%1$.2f%% @%2$s %3$d/%4$d\'</string>
+    <string name="temp_basal_extended_bolus">E %1$.2f U/sa @%2$s %3$d/%4$d deq</string>
+
+    <!-- Permission rationales (used by PumpPluginBase) -->
+    <string name="permission_bluetooth_title">Bluetooth</string>
+    <string name="permission_bluetooth_description">Ji bo ku sepan bi pompê re têkilî dayne, destûra Bluetooth pêwîst e</string>
+
+    <!-- Insulin -->
+    <string name="unknown">Nenas</string>
+    <string name="rapid_acting_oref">Novorapid</string>
+    <string name="lyumjev">Lyumjev</string>
+    <string name="free_peak_oref">Free-Peak Oref</string>
+    <string name="ultra_rapid_oref">Fiasp</string>
+    <string name="fast_acting_insulin_comment">Novorapid, Novolog, Humalog</string>
+    <string name="ultra_fast_acting_insulin_comment">Fiasp</string>
+    <string name="insulin_peak_time">Dema lûtikê [deq]</string>
+
+    <!-- Concentration -->
+    <string name="u10">U10</string>
+    <string name="u20">U20</string>
+    <string name="u40">U40</string>
+    <string name="u50">U50</string>
+    <string name="u100">U100</string>
+    <string name="u200">U200</string>
+    <string name="u300">U300</string>
+    <string name="u500">U500</string>
+    <string name="profile_isf_units_mgdl">mg/dL/U</string>
+    <string name="profile_isf_units_mmol">mmol/L/U</string>
+    <string name="formatsignedinsulinunits">%1$+.2f U</string>
+    <string name="format_carbs">%1$d g</string>
+    <string name="confirmation_line">%1$s: %2$s</string>
+    <string name="carbs">Karbohîdrat</string>
+    <string name="alarminxmin">Alarm di nav %1$d deq de bide</string>
+    <string name="pumpsuspended">Pompa hatiye rawestandin</string>
+    <string name="loopsuspended">Loop hatiye rawestandin</string>
+    <string name="pump_disconnected">Girêdana pompê qut bû</string>
+    <string name="basalprofilenotaligned">Nirxên bazalê li gorî saetan ne rêzkirî ne: %1$s</string>
+    <string name="minimalbasalvaluereplaced">Nirxa bazalê bi kêmtirîn nirxa piştgirîkirî hate guhertin: %1$s</string>
+    <string name="maximumbasalvaluereplaced">Nirxa bazalê bi herî zêde nirxa piştgirîkirî hate guhertin: %1$s</string>
+    <string name="profile_ins_units_per_hour">U/sa</string>
+    <string name="profile_carbs_per_unit">g/U</string>
+    <string name="mins">%1$d deq</string>
+    <string name="record">Tomar</string>
+    <string name="bolus">Bolus</string>
+    <string name="uel_extended_carbs">KARBOHÎDRATÊN DIRÊJKIRÎ</string>
+    <string name="profile_low_target">Armanca nizm a profîlê</string>
+    <string name="profile_high_target">Armanca bilind a profîlê</string>
+    <string name="profile_dia">Nirxa DIA ya profîlê</string>
+    <string name="profile_sensitivity_value">Nirxa hestiyariya profîlê</string>
+    <string name="profile_carbs_ratio_value">Rêjeya karbohîdratê ya profîlê</string>
+    <string name="value_out_of_hard_limits">»%1$s« %2$.2f ji sînorên hişk derbas dibe</string>
+    <string name="basal_value">Nirxa bazalê</string>
+    <string name="cobvsiob">COB li hemberî IOB</string>
+    <string name="slowabsorptiondetected_plain">!!!!! Vegirtina hêdî ya karbohîdratan hat dîtin: %1$d%% ji demê. Hesabkirina xwe dîsa kontrol bike. Dibe ku COB ji rastiyê zêdetir xuya bike û ji ber vê yekê însulîna zêde bê dayîn !!!!!</string>
+    <string name="bolus_constraint_applied_warn">Sînorê bolusê hate sepandin: ji %1$.2f U bo %2$.2f U</string>
+    <string name="bolus_recorded_only">Bolus dê tenê bê tomarkirin (ji aliyê pompê ve nayê dayîn)</string>
+    <string name="advisoralarm">Dema wextê xwarinê ye alarmê bide</string>
+    <string name="wizard_ecarbs">eCarbs %1$d g / %2$d sa (+%3$d deq)</string>
+    <string name="format_insulin_units">%1$.2f U</string>
+    <string name="insulin_with_percentage">%1$s (%2$d%%)</string>
+    <string name="carbs_with_time_later">%1$s (+%2$s)</string>
+    <string name="plugin_start_failed">Pêveka %1$s dest pê nekir û dibe ku nexebite. Ji kerema xwe AAPS-ê ji nû ve bide destpêkirin.</string>
+    <string name="plugin_work_failed">Di pêveka %1$s de çewtî çêbû û beşek ji wê rawestiya. Ji kerema xwe AAPS-ê ji nû ve bide destpêkirin.</string>
+</resources>

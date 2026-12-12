@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="description_pump_medtronic">Girêdana pompê ji bo Medtronic; cîhaza RileyLink û modela taybet a pompê pêwîst e</string>
+    <string name="medtronic_serial_number">Hejmara serial a pompê</string>
+    <string name="medtronic_pump_type">Cureya pompê</string>
+    <string name="medtronic_pump_frequency">Frekansa pompê</string>
+    <string name="medtronic_pump_bolus_delay">Derengiya destpêkirina bolusê (s)</string>
+    <string name="medtronic_pump_max_bolus">Bolusa herî zêde ya pompê (U)</string>
+    <string name="medtronic_pump_max_basal">Bazala herî zêde ya pompê (U/saet)</string>
+    <string name="medtronic_custom_action_wake_and_tune">Hişyar bike û kalîbre bike</string>
+    <string name="medtronic_custom_action_clear_bolus_block">Astengiya bolusê rake</string>
+    <string name="medtronic_custom_action_reset_rileylink">RileyLink ji nû ve saz bike</string>
+    <string name="medtronic_pump_battery_select">Cureya bateriyê (dîtina hêzê)</string>
+    <string name="medtronic_pump_battery_no">Nehatiye hilbijartin (dîtina hêsan)</string>
+    <string name="medtronic_pump_battery_alkaline">Alkalîn (dîtina berfireh)</string>
+    <string name="medtronic_pump_battery_lithium">Lîtyûm (dîtina berfireh)</string>
+    <string name="medtronic_pump_battery_nizn">NiZn (dîtina berfireh)</string>
+    <string name="medtronic_pump_battery_nimh">NiMH (dîtina berfireh)</string>
+    <string name="medtronic_pump_type_unsupported">Yên din (nayê piştgirîkirin)</string>
+    <string name="medtronic_pump_type_512">512</string>
+    <string name="medtronic_pump_type_712">712</string>
+    <string name="medtronic_pump_type_515">515</string>
+    <string name="medtronic_pump_type_715">715</string>
+    <string name="medtronic_pump_type_522">522</string>
+    <string name="medtronic_pump_type_722">722</string>
+    <string name="medtronic_pump_type_523_24a">523 (Fw 2.4A an kevntir)</string>
+    <string name="medtronic_pump_type_723_24a">723 (Fw 2.4A an kevntir)</string>
+    <string name="medtronic_pump_type_554_eu">554 (Fw ya YE &lt;= 2.6A)</string>
+    <string name="medtronic_pump_type_754_eu">754 (Fw ya YE &lt;= 2.6A)</string>
+    <string name="medtronic_pump_type_554_ca">554 (Fw ya Kanada &lt;= 2.7A)</string>
+    <string name="medtronic_pump_type_754_ca">754 (Fw ya Kanada &lt;= 2.7A)</string>
+    <string name="medtronic_bolus_delay_5s">5 s</string>
+    <string name="medtronic_bolus_delay_10s">10 s</string>
+    <string name="medtronic_bolus_delay_15s">15 s</string>
+    <string name="rl_battery_label">Bateriya RileyLink</string>
+    <string name="medtronic_error_serial_invalid">Hejmara serial ne derbasdar e.</string>
+    <string name="medtronic_error_pump_type_not_set">Cureya pompê nehat mîhengkirin.</string>
+    <string name="medtronic_error_pump_type_invalid">Cureya pompê nayê piştgirîkirin.</string>
+    <string name="medtronic_error_rileylink_address_invalid">Navnîşana RileyLink ne derbasdar e.</string>
+    <string name="medtronic_error_pump_type_set_differs_from_detected">Cureya pompê ya hatî dîtin ne wekî cureya mîhengkirî ye.</string>
+    <string name="medtronic_error_pump_basal_profiles_not_enabled">Mîhenga profîl/şêwazên bazalê li ser pompê neçalak e. Li ser pompê wê çalak bike.</string>
+    <string name="medtronic_error_pump_incorrect_basal_profile_selected">Profîla bazalê ya li ser pompê ne rast e (divê STD be).</string>
+    <string name="medtronic_error_pump_wrong_tbr_type_set">Cureya TBR ya li ser pompê ne rast e (divê Absolute be).</string>
+    <string name="medtronic_error_pump_wrong_max_bolus_set">Bolusa herî zêde ya li ser pompê ne rast e (divê %1$.2f be).</string>
+    <string name="medtronic_error_pump_wrong_max_basal_set">Bazala herî zêde ya li ser pompê ne rast e (divê %1$.2f be).</string>
+    <string name="medtronic_error_operation_not_possible_no_configuration">Ev operasyon ne gengaz e.\n\nBerî bikaranîna vê operasyona, divê pêşî pompê Medtronic mîheng bikî.</string>
+    <string name="medtronic_error_pump_24h_time_change_requested">Guhertina demê ya ji 24 saetan mezintir hat xwestin.</string>
+    <string name="medtronic_cmd_cancel_bolus_not_supported">Te bolus betal kir piştî ku jixwe li ser pompê hate mîhengkirin. Ji ber ku pompê Medtronic piştgirî nade betalbûnê, divê tu wê bi destan betal bikî. Pompê bike moda Rawestandî û dû re ji nû ve Bidomîne (heke hîn jî dixwazî betal bikî). Sepan dê guhertinan di nûvekirina paşîn de (di nav kêmtirî 5 deqeyan de) bistîne.</string>
+    <string name="medtronic_cmd_cant_read_tbr">TBR-a niha nehat xwendin.</string>
+    <string name="medtronic_cmd_cant_cancel_tbr_stop_op">TBR-a niha nehat betal kirin. Operasyon tê rawestandin.</string>
+    <string name="medtronic_cmd_set_profile_pattern_overflow">Mîhengkirina profîlê bi ser neket, ji ber ku rêjeya bazalê ya şêwazên jêrîn pir mezin e: %1$s</string>
+    <string name="medtronic_cmd_bolus_could_not_be_delivered">Bolus nehat dayîn.</string>
+    <string name="medtronic_cmd_bolus_could_not_be_delivered_no_insulin">Bolus nehat dayîn, ji ber ku însulîna heyî (%1$.2f) ji ya ji bo bolusê pêwîst (%2$.2f) kêmtir e.</string>
+    <string name="medtronic_cmd_tbr_could_not_be_delivered">TBR nehat mîhengkirin.</string>
+    <string name="medtronic_cmd_cant_cancel_tbr">TBR-a niha nehat betal kirin.</string>
+    <string name="medtronic_cmd_basal_profile_could_not_be_set">Profîla bazalê nehat mîhengkirin.</string>
+    <string name="medtronic_cmd_basal_profile_not_set_is_same">Profîla bazalê jixwe heman e, lewma dê careke din neyê mîhengkirin.</string>
+    <string name="medtronic_cmd_desc_get_history">Dîrokê bistîne - Rûpela %1$d (%2$d/16)</string>
+    <string name="medtronic_cmd_desc_get_history_request">Dîrokê bistîne - Rûpela %1$d</string>
+    <string name="medtronic_cmd_desc_get_time">Dema pompê bistîne</string>
+    <string name="medtronic_cmd_desc_set_time">Dema pompê mîheng bike</string>
+    <string name="medtronic_cmd_desc_get_battery_status">Rewşa bateriyê bistîne</string>
+    <string name="medtronic_cmd_desc_get_settings">Mîhengan bistîne</string>
+    <string name="medtronic_cmd_desc_get_model">Modela pompê bistîne</string>
+    <string name="medtronic_cmd_desc_get_basal_profile">Profîla bazalê bistîne</string>
+    <string name="medtronic_cmd_desc_set_basal_profile">Profîla bazalê mîheng bike</string>
+    <string name="medtronic_cmd_desc_get_tbr">Bazala demkî bistîne</string>
+    <string name="medtronic_cmd_desc_set_tbr">Bazala demkî mîheng bike</string>
+    <string name="medtronic_cmd_desc_cancel_tbr">Bazala demkî betal bike</string>
+    <string name="medtronic_cmd_desc_set_bolus">Bolus mîheng bike</string>
+    <string name="medtronic_cmd_desc_get_remaining_insulin">Însulîna mayî bistîne</string>
+    <string name="medtronic_pump_connected_now">Niha</string>
+    <string name="ago">berê</string>
+    <string name="medtronic_notification_check_time_date">Demjimêra pompê divê were nûvekirin</string>
+    <string name="set_neutral_temps_title">Bazalên demkî yên bêbandor mîheng bike</string>
+    <string name="set_neutral_temps_summary">Heke çalak be, dê berî dawiya her saetê bazala demkî betal bike. Ev rêbaz dikare pêşî li hin pompên ku her saetê deng an lerizînê didin bigire.</string>
+    <string name="invalid_history_data">Daneyên dîroka pompê yên nederbasdar hatin dîtin. Pirsgirêkeke nû veke û tomaran pêşkêş bike.</string>
+    <string name="riley_statistics">Statîstîkên RL</string>
+    <string name="clicked_refresh">Nûkirin hate tikandin</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omnipod_eros_pump_description">Girêdana pompê ji bo Omnipod Eros (modela kevntir bi qapa derzî ya zelal). Cîhazeke RileyLink bi firmware-a guhertoya herî kêm 2.0 pêwîst e.</string>
+    <string name="omnipod_eros_error_riley_link_address_invalid">Navnîşana RileyLink nederbasdar e.</string>
+    <string name="omnipod_eros_preferences_pulse_log_button_enabled">Bişkoja Tomara pûlsan di menûya Rêveberiya Podê de nîşan bide</string>
+    <string name="omnipod_eros_preferences_riley_link_stats_button_enabled">Bişkoja Amarên RileyLink di menûya Rêveberiya Podê de nîşan bide</string>
+    <string name="omnipod_eros_preferences_battery_change_logging_enabled">Tomarkirina guhertina bateriyê di beşa Kiryar de çalak bike</string>
+    <string name="omnipod_eros_preferences_category_riley_link">RileyLink</string>
+    <string name="omnipod_eros_history_bolus_value">%1$.2f U</string>
+    <string name="omnipod_eros_history_bolus_value_with_carbs">%1$.2f U, CH=%2$.1f g</string>
+    <string name="omnipod_eros_history_tbr_value">Rêje: %1$.2f U/sa, dem: %2$d deqe</string>
+    <string name="omnipod_eros_error_crc_mismatch">Ragihandin bi ser neket: kontrola rastiya peyamê bi ser neket</string>
+    <string name="omnipod_eros_error_invalid_packet_type">Ragihandin bi ser neket: pakêteke nederbasdar ji Podê hat wergirtin</string>
+    <string name="omnipod_eros_error_invalid_progress_state">Ragihandin bi ser neket: Pod di rewşeke şaş de ye</string>
+    <string name="omnipod_eros_error_invalid_response">Ragihandin bi ser neket: bersiveke nederbasdar ji Podê hat wergirtin</string>
+    <string name="omnipod_eros_error_invalid_message_sequence_number">Ragihandin bi ser neket: peyamek bi hejmareke rêzbendiyê ya nederbasdar ji Podê hat wergirtin</string>
+    <string name="omnipod_eros_error_invalid_message_address">Ragihandin bi ser neket: peyamek bi navnîşana nederbasdar ji Podê hat wergirtin</string>
+    <string name="omnipod_eros_error_message_decoding_failed">Ragihandin bi ser neket: şîfrekirina peyama ji Podê hatî wergirtin bi ser neket</string>
+    <string name="omnipod_eros_error_nonce_resync_failed">Ragihandin bi ser neket: hevdemkirina nonce bi ser neket</string>
+    <string name="omnipod_eros_error_nonce_out_of_sync">Ragihandin bi ser neket: nonce ne hevdem e</string>
+    <string name="omnipod_eros_error_not_enough_data">Ragihandin bi ser neket: ji Podê daneyên têr nehatin wergirtin</string>
+    <string name="omnipod_eros_error_pod_fault">Çewtiyeke Podê (%1$03d %2$s) hat dîtin. Ji kerema xwe Podê xwe neçalak bike û yekî nû çalak bike</string>
+    <string name="omnipod_eros_error_pod_returned_error_response">Ragihandin bi ser neket: Podê bersiveke çewtiyê vegerand</string>
+    <string name="omnipod_eros_error_communication_failed_no_response_from_riley_link">Ji RileyLink bersiv nehate</string>
+    <string name="omnipod_eros_error_communication_failed_riley_link_interrupted">RileyLink hate qutkirin</string>
+    <string name="omnipod_eros_error_communication_failed_no_response_from_pod">Ji Podê bersiv nehate</string>
+    <string name="omnipod_eros_error_set_basal_failed_delivery_might_be_suspended">Sazkirina profîla bazalê bi ser neket. Dibe ku dayîn rawestiyabe! Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike û heke pêwîst be dayînê ji nû ve bidomîne.</string>
+    <string name="omnipod_eros_error_set_basal_might_have_failed_delivery_might_be_suspended">Dibe ku sazkirina profîla bazalê bi ser neketibe. Dibe ku dayîn rawestiyabe! Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike û heke pêwîst be dayînê ji nû ve bidomîne.</string>
+    <string name="omnipod_eros_error_set_basal_failed_delivery_suspended">Sazkirina profîla bazalê bi ser neket. Dayîn rawestiyaye! Ji kerema xwe dayînê bi destan ji dîmendera pompê bidomîne.</string>
+    <string name="omnipod_eros_error_cancel_temp_basal_failed_uncertain">Dibe ku betal kirina bazala demkî bi ser neketibe. Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike.</string>
+    <string name="omnipod_eros_error_set_temp_basal_failed_old_tbr_might_be_cancelled">Sazkirina bazala demkî bi ser neket. Heke bazala demkî berê dimeşiya, dibe ku hatibe betal kirin. Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike.</string>
+    <string name="omnipod_eros_error_set_temp_basal_failed_old_tbr_cancelled_new_might_have_failed">Dibe ku sazkirina bazala demkî bi ser neketibe. Heke bazala demkî berê dimeşiya, ew hatiye betal kirin. Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike.</string>
+    <string name="omnipod_eros_error_set_temp_basal_failed_validation">Divê dema TBR ji sifirê mezintir be û ji %1$s deqeyan re pirjimar be.</string>
+    <string name="omnipod_eros_error_set_time_failed_delivery_might_be_suspended">Dibe ku sazkirina demê bi ser neketibe. Dibe ku dayîn rawestiyabe! Ji kerema xwe rewşa Podê bi destan li dîmendera pompê nû bike û heke pêwîst be dayînê ji nû ve bidomîne.</string>
+    <string name="omnipod_eros_error_set_time_failed_delivery_suspended">Sazkirina demê bi ser neket. Dayîn rawestiyaye! Ji kerema xwe dayînê bi destan li dîmendera pompê bidomîne.</string>
+    <string name="omnipod_eros_error_automatic_time_or_timezone_change_failed">Guhertina otomatîk a demê li ser Podê bi ser neket. Divê tu demê bi destan ji dîmendera pompê re hevdem bikî.</string>
+    <string name="omnipod_eros_error_bolus_failed_uncertain">Nekarî hate piştrastkirin ka bolus bi ser ket an na. Ji kerema xwe bi guhdarîkirina tik-tikê bi destan piştrast bike ku Podê te bolusê dide. <b>Heke tu piştrast î ku bolus bi ser neketiye, divê toma bolusê ji Dermankirinan bi destan jê bibî, tewra niha li \'Bolusê betal bike\' bitikînî jî!</b></string>
+    <string name="omnipod_eros_error_bolus_failed_uncertain_smb">Nekarî hate piştrastkirin ka bolusa SMB (%1$.2f U) bi ser ket an na. <b>Heke tu piştrast î ku bolus bi ser neketiye, divê toma SMB-ê ji Dermankirinan bi destan jê bibî.</b></string>
+    <string name="omnipod_eros_error_tbr_running_but_aaps_not_aware">Bazala demkî li ser Podê dixebite, lê AAPS ji vê bazala demkî haydar nîne. Ji kerema xwe bazala demkî bi destan betal bike.</string>
+    <string name="omnipod_eros_pod_management_button_riley_link_stats">Amarên RileyLink</string>
+    <string name="omnipod_eros_pod_management_button_reset_riley_link_config">RileyLink ji nû ve saz bike</string>
+    <string name="omnipod_eros_pod_management_pulse_log">Tomara pûlsan</string>
+    <string name="omnipod_eros_pod_management_pulse_log_value">Tomara pûlsan (li clipboardê hate kopîkirin)</string>
+    <string name="omnipod_eros_pod_activation_wizard_start_pod_activation_text">Podeke nû bi însulîna têr ji bo 3 rojan dagire.\n\nDi dema dagirtinê de li benda du bîpên ji Podê be. Ew nîşan didin ku herî kêm 80U hatiye têxistin. Piştî bihîstina her du bîpan jî, pêdivî ye şîrînga dagirtinê bi tevahî vala bikî.\n\nPiştî dagirtina Podê, li <b>Pêş</b> bitikîne.\n\n<b>Têbînî:</b> niha qapa derziya Podê ranegrê.\n<b>Têbînî:</b> ji kerema xwe RileyLink li ser xwe rast bike û Podê çend înç dûrî wê deynê.</string>
+    <string name="omnipod_eros_pod_activation_wizard_initialize_pod_text">Tê hewl dan ku Podê nû were cotkirin û were amadekirin.\n\nPiştî ku pêvajoya destpêkirinê bi serfirazî qediya, dikarî li <b>Pêş</b> bitikînî.\n\n<b>Têbînî:</b> ji kerema xwe RileyLink li ser xwe rast bike û Podê çend înç dûrî wê deynê.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sensitivity_oref1">Hestiyariya Oref1</string>
+    <string name="sensitivity_aaps">Hestiyariya AAPS</string>
+    <string name="sensitivity_weighted_average">Navîna girandî ya hestiyariyê</string>
+    <string name="description_sensitivity_aaps">Hestiyariyê wekî Oref0 tê hesabkirin, lê dikarî çarçoveya demê ya berê diyar bikî. Herî kêm vegirtina karbohîdratan li gorî dema herî dirêj a vegirtina karbohîdratan a di vebijêrkan de tê hesabkirin.</string>
+    <string name="description_sensitivity_oref1">Hestiyariyê ji daneyên 8 saet an 24 saetên berê tê hesabkirin (ya hestiyartir tê bikaranîn). Karbohîdrat (heke nehatibe vegirtin) piştî dema di vebijêrkan de tê birîn. Pêvek herwiha UAM jî hesab dike.</string>
+    <string name="description_sensitivity_weighted_average">Hestiyariyê wekî navînek girandî ji cudahiyan tê hesabkirin. Cudahiyên nûtir giraniya zêdetir hildigirin. Herî kêm vegirtina karbohîdratan li gorî dema herî dirêj a vegirtina karbohîdratan a di vebijêrkan de tê hesabkirin. Ev algorîtma herî zû guhertinên hestiyariyê dişopîne.</string>
+    <string name="uam_disabled_oref1_not_selected">UAM neçalak e, ji ber ku girêdayî pêveka hestiyariya Oref1 ye</string>
+    <string name="absorption_settings_title">Mîhengên vegirtinê</string>
+</resources>

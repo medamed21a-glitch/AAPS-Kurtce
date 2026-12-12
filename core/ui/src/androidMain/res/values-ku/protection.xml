@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="biometric_title">Piştrastkirin pêwîst e</string>
+    <string name="biometric_description">Tiliya xwe li ser xwînera tiliyê deynê da ku nasnameya xwe piştrast bikî</string>
+    <string name="settings_protection">Parastina mîhengan</string>
+    <string name="application_protection">Parastina sepanê</string>
+    <string name="bolus_protection">Parastina bolusê</string>
+    <string name="protection_timeout_title">Mayîna şîfre û PINê [çirke]</string>
+    <string name="protection_timeout_summary">Dem berî ku şîfre an PIN ji nû ve were xwestin</string>
+    <string name="unsecure_fallback_biometric">Vegere ya neewle</string>
+    <string name="unsecure_fallback_descriotion_biometric">Ji bo ku parastina biyometrîk bikêr be, divê şîfreya masterê ji bo vegerê were sazkirin.\n\nJi kerema xwe şîfreya masterê saz bike!</string>
+    <string name="password_set">Şîfre hate sazkirin!</string>
+    <string name="datastore_password_cleared">Şîfreya derxistinê ya tomarkirî hate paqijkirin!</string>
+    <string name="pin_set">PIN hate sazkirin!</string>
+    <string name="password_not_set">Şîfre nehatiye sazkirin</string>
+    <string name="pin_not_set">PIN nehatiye sazkirin</string>
+    <string name="password_not_changed">Şîfre nehatiye guhertin</string>
+    <string name="pin_not_changed">PIN nehatiye guhertin</string>
+    <string name="pin_cleared">PIN hate paqijkirin!</string>
+    <string name="protection_password_hint">Şîfreyê li vir binivîse</string>
+    <string name="protection_pin_hint">PIN-ê li vir binivîse</string>
+    <string name="auth_hint_master_password">Şîfreya master binivîse</string>
+    <string name="auth_hint_master_or_pin">Şîfreya master an PIN binivîse</string>
+    <string name="auth_hint_master_or_password">Şîfreya master an şîfreya xwerû binivîse</string>
+    <string name="use_pin_password">PIN/Şîfre bikar bîne</string>
+    <string name="current_master_password">Şîfreya master ya niha</string>
+    <string name="master_password_not_set">Şîfreya master nehatiye sazkirin</string>
+    <string name="aaps_directory_not_selected">Peldanka AAPS nehatiye hilbijartin</string>
+    <string name="aaps_directory_access_lost">Gihîştina peldanka AAPS winda bû, ji ber vê yekê mîheng êdî li telefonê nayên hilanîn. Peldankê dîsa hilbijêre.</string>
+</resources>

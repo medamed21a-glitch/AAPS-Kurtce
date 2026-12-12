@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ns_client_bg">Glukoza NSClient</string>
+    <string name="description_source_ns_client">Daneyên glukozê ji Nightscout dakêşe</string>
+    <string name="source_xdrip">Glukoza xDrip+</string>
+    <string name="description_source_xdrip">Nirxên glukozê ji xDrip+ û sepanên lihevhatî (mînak Juggluco) werdigire.</string>
+    <string name="dexcom_app_patched">BYODA</string>
+    <string name="description_source_dexcom">Nirxên glukozê ji sepanê \'Build Your Own Dexcom App\' werdigire.</string>
+    <string name="glimp">Glimp</string>
+    <string name="description_source_glimp">Nirxên glukozê ji Glimp werdigire.</string>
+    <string name="mm640g">MM640g</string>
+    <string name="description_source_mm640g">Nirxên glukozê ji 600SeriesAndroidUploader werdigire.</string>
+    <string name="poctech">Poctech</string>
+    <string name="description_source_poctech">Nirxên glukozê ji sepana Poctech werdigire.</string>
+    <string name="glunovo">Glunovo</string>
+    <string name="description_source_glunovo">Nirxan ji sepana Glunovo werdigire.</string>
+    <string name="intelligo">Intelligo</string>
+    <string name="description_source_intelligo">Nirxan ji sepana Intelligo werdigire.</string>
+    <string name="tomato">Tomato (MiaoMiao)</string>
+    <string name="description_source_tomato">Nirxên glukozê ji sepana Tomato (cîhaza MiaoMiao) werdigire.</string>
+    <string name="random_bg">Glukoza tesadufî</string>
+    <string name="description_source_random_bg">Daneyên glukozê yên tesadufî diafirîne (tenê moda demo)</string>
+    <string name="syai_tag_app">Syai/Ottai</string>
+    <string name="description_source_patched_syai_tag_app">Daneyên glukozê ji sepana Syai/Ottai werdigire.</string>
+    <string name="patched_si_app">Sepana SI</string>
+    <string name="description_source_patched_si_app">Daneyên glukozê ji sepana Sibionic SI ya guhertî an ji sepana Sibionics werdigire.</string>
+    <string name="patched_sino_app">Sepana Sino</string>
+    <string name="description_source_patched_sino_app">Daneyên glukozê ji sepana Sino ya guhertî werdigire.</string>
+    <string name="instara_app">Instara</string>
+    <string name="description_source_instara_app">Nirxên glukozê ji sepana Instara werdigire.</string>
+    <string name="pref_title_instara_history_request">Daxwaza daneyên dîrokî yên Instara</string>
+    <string name="pref_summary_instara_history_request">Di paşxaneyê de daneyên dîrokî yên ku dibe ku kêm bin bixwaze</string>
+    <string name="notification_reader">Xwînera agahdariyan</string>
+    <string name="description_source_notification_reader">Nirxên glukozê ji agahdariyên sepanên fermî yên CGM (Dexcom, Medtronic, Eversense û hwd.) dixwîne.</string>
+    <string name="permission_dexcom_title">Dexcom CGM</string>
+    <string name="permission_dexcom_description">Ji bo wergirtina daneyên CGM ji sepana Dexcom, sepanê destûr pêwîst e</string>
+    <string name="permission_notification_listener_title">Gihîştina agahdariyan</string>
+    <string name="permission_notification_listener_description">Ji bo xwendina nirxên glukozê ji agahdariyên sepana CGM pêwîst e</string>
+    <string name="aidex">Sepana MicroTech CGM</string>
+    <string name="description_source_aidex">Nirxên CGM ji LinX, LinX vista, Equil G. Smart 2, Diaexpert 2 û hwd. werdigire.</string>
+    <string name="aidex_sensor_expired">Dema sensörê qediya; ji kerema xwe sensorek nû bi cih bike</string>
+    <string name="aidex_sensor_error">Çewtiya sensörê; ji kerema xwe rewşa sensörê kontrol bike</string>
+    <string name="aidex_sensor_stabilizing">Sensör xwe aram dike; ji kerema xwe bisekine…</string>
+    <string name="aidex_sensor_replace">Divê sensör bê guhertin; ji kerema xwe di zûtirîn demê de sensorek nû bi cih bike</string>
+    <string name="aidex_signal_lost">Sînyala sensörê winda bû; ji kerema xwe girêdanê kontrol bike</string>
+    <string name="a11y_bg_duplicate">xwendina dubare</string>
+</resources>

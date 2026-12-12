@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="string_a002">Depo vala ye\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a003">Dema Patchê qediya\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a004">Girtin\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a005">Testa xwekontrolkirinê ya destpêkê bi ser neket\nPatch hatiye neçalakkirin. Patch-ê niha biguherîne.</string>
+    <string name="string_a007">Germahiya neguncayî\nDayîna însulînê an pêvajoya \'Patch-ê çalak bike\' rawestiyaye. Niha ji germahiya zêde dûr bimîne.</string>
+    <string name="string_a016">Çewtiya têxistina derziyê\nRewşa knopikê kontrol bike û li \'Dîsa biceribîne\' bitikîne.</string>
+    <string name="string_a018">Çewtiya bateriya Patchê\nPatch hatiye neçalakkirin û\ndayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a019">Çewtiya bateriya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a020">Çewtiya çalakkirina Patchê\nDema pêvajoya \'Patch-ê çalak bike\' qediya. Ji bo neçalakkirina Patch-a niha li \'Pejirandin\' bitikîne. Patch-ê niha biguherîne.</string>
+    <string name="string_a022">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a023">Çewtiya Patchê\nPatch hatiye neçalakkirin û\ndayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a034">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a041">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a042">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a043">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a044">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a106">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a107">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a108">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a116">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a117">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_a118">Çewtiya Patchê\nPatch hatiye neçalakkirin û dayîna însulînê rawestiyaye. Patch-ê niha biguherîne.</string>
+    <string name="string_b000">Dema xebata Patchê dê %s biqede. Ji bo guhertina Patchê amade be.</string>
+    <string name="string_b001">Dawiya rawestandina însulînê\nJi bo ji nû ve destpêkirina dayîna însulînê li \'Bidomîne\' bitikîne.</string>
+    <string name="string_b003">Depo kêm e\nDi demeke nêz de Patch-ê biguherîne.</string>
+    <string name="string_b005">Dema xebata Patchê qediya\nPatch-ê niha biguherîne.</string>
+    <string name="string_b006">Dema Patchê nêzîk e ku biqede\nPatch-ê niha biguherîne.</string>
+    <string name="string_b012">Çalakkirina Patchê netemam e\nPêvajoya \'Patch-ê çalak bike\' temam bike.</string>
+    <string name="string_b018">Bateria Patchê kêm e\nJi bo guhertina Patchê amade be.</string>
+</resources>

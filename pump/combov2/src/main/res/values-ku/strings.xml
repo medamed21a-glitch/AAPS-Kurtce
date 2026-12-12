@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="combov2_plugin_name">Accu-Chek Combo</string>
+    <string name="combov2_plugin_description">Girêdana xwezayî ya pompê ji bo pompên Accu-Chek Combo</string>
+    <string name="combov2_could_not_connect">Nekarî bi pompê re girê bide</string>
+    <string name="combov2_not_paired">Bi pompê re nehatî cotkirin</string>
+    <string name="combov2_warning">Hişyariya Combo</string>
+    <string name="combov2_error">Çewtiya Combo</string>
+    <string name="combov2_warning_4">Ji bo nûvekirinê bi xeta alîkariyê re têkilî dayne</string>
+    <string name="combov2_warning_10">Çewtiya Bluetooth; cotkirinê ji nû ve bike</string>
+    <string name="combov2_error_1">Depo vala ye</string>
+    <string name="combov2_error_2">Bateria vala ye</string>
+    <string name="combov2_error_4">Girtin</string>
+    <string name="combov2_error_5">Xebata pompa-ya yedek qediya</string>
+    <string name="combov2_error_6">Çewtiya mekanîkî</string>
+    <string name="combov2_error_7">Çewtiya elektronîkî</string>
+    <string name="combov2_error_8">Qutbûna hêzê</string>
+    <string name="combov2_error_9">Xebata pompa-ya deynkirî qediya</string>
+    <string name="combov2_error_10">Çewtiya depoyê</string>
+    <string name="combov2_error_11">Seta infûzyonê nehatiye amadekirin</string>
+    <string name="combov2_extended_bolus_not_supported">Bolusa dirêjkirî nayê piştgirîkirin</string>
+    <string name="combov2_title">Accu-Chek Combo v2</string>
+    <string name="combov2_pair_with_pump_title">Bi pompê re cot bike</string>
+    <string name="combov2_unpair_pump_title">Cotkirina pompê rake</string>
+    <string name="combov2_driver_state_label">Rewşa ajokerê</string>
+    <string name="bluetooth_address">Navnîşana Bluetooth</string>
+    <string name="combov2_start_pairing">Cotkirinê dest pê bike</string>
+    <string name="combov2_pairing_in_progress">Cotkirina Combo berdewam e</string>
+    <string name="combov2_pairing_start_steps">Gavên cotkirina Combo-ya xwe:\n\n
+1. Li ser pompê xwe, biçê Mîhengên Bluetooth\n
+2. Kontrol bike ka cîhazek jixwe wekî cotkirî xuya dike; heke wisa be, li dîmendera pompê ya \"Cîhazê jê bibe\" here û wê jê bibe/cotkirinê rake\n
+3. Biçe dîmendera pompê ya \"Cîhazê zêde bike\" û li ser pompê dest bi cotkirinê bike\n
+4. Ji bo destpêkirina cotkirinê di AndroidAPS-ê de li bişkoja \"Dest bi cotkirinê bike\" ya li jêr bitikîne\n</string>
+    <string name="combov2_steps_if_no_connection_during_pairing">Piştî demekê, navê telefonê li ser dîmendera pompê xuya dike; ji bo pejirandinê CHECK bitikîne.\n\n
+Piştî ku cotkirin bi serkeftî qediya, cotkirina xelasbûyî li ser pompê piştrast bike û bi du caran tikandina bişkoja CHECK-ê vegere dîmendera sereke ya pompê.\n\n
+Heke piştî zêdetirî nêzî 5 deqeyan girêdan çênebe:\n\n
+1. Paşde bitikîne an jî bişkoja \"Cotkirinê betal bike\" bitikîne\n
+2. Cotkirinê li ser Combo betal bike (ji bo betal kirina cotkirinê bişkojên UP û MENU-ê di heman demê de bitikîne)\n
+3. Dîsa biceribîne cot bike</string>
+    <string name="combov2_enter_pin">PIN-ê binivîse</string>
+    <string name="combov2_cancel_pairing">Cotkirinê betal bike</string>
+    <string name="combov2_confirm_cancel_pairing_message">Tu bi rastî dixwazî cotkirinê betal bikî?</string>
+    <string name="combov2_confirm_unpair_message">Tu bi rastî dixwazî cotkirina pompê rakî?</string>
+    <string name="combov2_pin_hint">PIN-a 10 reqemî</string>
+    <string name="combov2_pairing_finished_successfully">Bi Combo re bi serkeftî hate cotkirin</string>
+    <string name="combov2_pairing_cancelled">Bikarhêner cotkirina bi Combo betal kir</string>
+    <string name="combov2_pairing_combo_scan_timeout_reached">Demjimêra skankirina Combo qediya</string>
+    <string name="combov2_pairing_failed_due_to_error">Ji ber çewtiyê cotkirin bi ser neket: %1$s</string>
+    <string name="combov2_pairing_aborted_unknown_reasons">Ji sedemên nenas cotkirin hate betal kirin</string>
+    <string name="combov2_scanning_for_pump">Pomp tê skankirin</string>
+    <string name="combov2_establishing_bt_connection">Girêdana Bluetooth tê damezrandin (hewldana %1$d)</string>
+    <string name="combov2_pairing_performing_handshake">Bi pompê re pêwendî tê damezrandin</string>
+    <string name="combov2_pairing_pump_requests_pin">Pompa PIN-a 10 reqemî dixwaze</string>
+    <string name="combov2_pairing_finishing">Cotkirin tê qedandin</string>
+    <string name="combov2_no_connection_for_n_mins">%1$d deqe girêdan tune</string>
+    <string name="combov2_less_than_one_minute_ago">Kêmtirî deqeyek berê</string>
+    <string name="combov2_setting_current_pump_time">Dema niha ya pompê tê mîhengkirin</string>
+    <string name="combov2_setting_current_pump_date">Dîroka niha ya pompê tê mîhengkirin</string>
+    <string name="combov2_not_initialized">Nehatiye destpêkirin</string>
+    <string name="combov2_checking_pump">Pompa tê kontrolkirin</string>
+    <string name="combov2_ready">Amade</string>
+    <string name="combov2_suspended">Rawestiyaye</string>
+    <string name="combov2_pump_is_suspended">Pompa rawestiyaye</string>
+    <string name="combov2_executing_command">Ferman tê pêkanîn</string>
+    <string name="combov2_getting_basal_profile_cmddesc">Profîla bazalê tê wergirtin</string>
+    <string name="combov2_setting_basal_profile_cmddesc">Profîla bazalê tê mîhengkirin</string>
+    <string name="combov2_setting_tbr_cmddesc">TBR-a %1$d%% ji bo %2$d deqeyan tê mîhengkirin</string>
+    <string name="combov2_cancelling_tbr">TBR-a heyî tê betal kirin</string>
+    <string name="combov2_fetching_tdd_history_cmddesc">Dîroka TDD tê wergirtin</string>
+    <string name="combov2_updating_pump_datetime_cmddesc">Dîrok û dema pompê tên nûvekirin</string>
+    <string name="combov2_updating_pump_status_cmddesc">Rewşa pompê tê nûvekirin</string>
+    <string name="combov2_pairing_pin_failure">PIN-ê nehat qebûlkirin. Kontrol bike ka çewtiyek nivîsandinê çêbûye. Heke ev dubare dibe, cotkirinê betal bike û dîsa biceribîne.</string>
+    <string name="combov2_discovery_duration">Dirêjahiya dîtinê (bi çirkeyan)</string>
+    <string name="combov2_verbose_logging">Tomarkirina berfireh a Combo çalak bike</string>
+    <string name="combov2_getting_basal_profile">Profîla bazalê tê wergirtin; %1$d faktor hatin xwendin</string>
+    <string name="combov2_setting_basal_profile">Profîla bazalê tê mîhengkirin; %1$d faktor hatin nivîsandin</string>
+    <string name="combov2_delivering_bolus">Bolus tê dayîn (%1$.1f ji %2$.1f U hat dayîn)</string>
+    <string name="combov2_cannot_deliver_pump_suspended">Dermankirin nayê dayîn — pompa rawestiyaye</string>
+    <string name="combov2_insufficient_insulin_in_reservoir">Di depoyê de însulîna têr tune</string>
+    <string name="combov2_bolus_cancelled">Bolus hate betal kirin</string>
+    <string name="combov2_bolus_delivery_failed">Dayîna bolusê bi ser neket. Xuya ye ku tu bolus nehat dayîn. Ji bo piştrastbûnê, pompê kontrol bike da ku bolusa dubare neyê dayîn, paşê dîsa bolusê bide. Ji bo parastinê li hemberî çewtiyan, bolus bi xweberî ji nû ve nayê dayîn.</string>
+    <string name="combov2_bolus_not_delivered">Bolus nehat dayîn</string>
+    <string name="combov2_cannot_access_pump_data">Gihîştina daneyên pompê ne gengaz e; divê pompa dîsa bê cotkirin</string>
+    <string name="combov2_bolus_outcome_unknown">Di dema dayîna bolusê de girêdana bi pompê re qut bû. Heta wê gavê pompayê %1$s dabû, lê dibe ku hîn jî yê mayî bide. Boluseke din nede. AAPS dê di girêdana pêş de mîqdara rastîn ji pompê bixwîne.</string>
+    <string name="combov2_bolus_stopped_history_unknown">Pompayê bolus piştî %1$s rawestand. Piştre girêdan qut bû, ji ber vê yekê AAPS nekariye dîroka pompê bixwîne. AAPS dê di girêdana pêş de mîqdara rastîn bixwîne. Berî bolusa din pompê kontrol bike.</string>
+    <string name="combov2_bolus_stopped_after_error">Bolus piştî %1$s ji ber çewtiyekê hate rawestandin. Berî bolusa din pompê kontrol bike.</string>
+    <string name="combov2_bolus_request_outcome_unknown">Dema AAPS bolusê ji pompê re dişand, girêdan qut bû; ji ber vê yekê nayê zanîn ka pompayê bolus wergirtiye an na. Berî bolusa din dîroka bolusê ya pompê kontrol bike. AAPS dê di girêdana pêş de mîqdara rastîn ji pompê bixwîne.</string>
+    <string name="combov2_unknown_bolus_in_history">Di dîroka pompê de bolusek heye ku AAPS ji wê haydar nebû. Bolusa daxwazkirî nehat dayîn, ji ber ku bê hesibandina wê însulînê hate hesabkirin. Dîroka bolusê ya pompê û IOB-ya di AAPS-ê de kontrol bike. Heke bolusek hîn jî pêwîst be, wê dîsa hesab bike.</string>
+    <string name="combov2_bolus_given_other_boluses_found">Bolus hate dayîn, lê di dîroka pompê de bolusên din jî hatin dîtin ku AAPS ji wan haydar nebû. Ew niha hatin tomarkirin. Berî bolusa din IOB-ê kontrol bike.</string>
+    <string name="combov2_incorrect_active_basal_profile">Profîla bazalê ya çalak şaş e; divê profîla 1 çalak be, ne profîla %1$d</string>
+    <string name="combov2_unrecognized_alert">Hişyariya Combo nayê nasîn</string>
+    <string name="combov2_combo_alert">Hişyariya Combo</string>
+    <string name="combov2_current_tbr">%1$d%% (%2$d deq dimîne)</string>
+    <string name="combov2_current_tbr_less_than_1min">%1$d%% (kêmtirî 1 deq dimîne)</string>
+    <string name="combov2_load_tdds_cancelled">Barkirina TDD-yan hate betal kirin</string>
+    <string name="combov2_retrieving_tdds_failed">Wergirtina TDD-yan bi ser neket</string>
+    <string name="combov2_battery_empty">Vala</string>
+    <string name="combov2_battery_low">Kêm</string>
+    <string name="combov2_battery_full">Tije</string>
+    <string name="combov2_battery_low_warning">Bateria pompê kêm e</string>
+    <string name="combov2_reservoir_low_warning">Asta depoya pompê kêm e</string>
+    <string name="combov2_setting_tbr_succeeded">Sazkirina TBR bi ser ket</string>
+    <string name="combov2_setting_tbr_failed">Sazkirina TBR bi ser neket</string>
+    <string name="combov2_set_emulated_100_tbr">TBR-a 100 ji sedî ya şibandî saz bike</string>
+    <string name="combov2_letting_emulated_100_tbr_finish">Bihêle TBR-a 100 ji sedî ya şibandî ya heyî biqede</string>
+    <string name="combov2_ignoring_redundant_100_tbr">Daxwaza TBR-a 100 ji sedî ya dubare tê paşguhkirin</string>
+    <string name="combov2_hit_unexpected_tbr_limit">Dema sererastkirina TBR-ê sînoreke nediyar derket: rêjeya armanc %1$d%% bû, sînor li %2$d%% hat dîtin</string>
+    <string name="combov2_cannot_set_absolute_tbr_if_basal_zero">Heke rêjeya bingehîn a bazalê sifir be, TBR-a mutleq nayê mîhengkirin</string>
+    <string name="combov2_unpair_pump_summary">Cotkirina AAPS û Android-ê ji pompaya Accu-Chek Combo ya niha ya cotkirî rake</string>
+    <string name="combov2_unknown_tbr_detected">TBR-eke nenas hat dîtin û rawestandin; rêje: %1$d%%; dema mayî: %2$s</string>
+    <string name="combov2_connection_error">Çewtiya girêdanê: %1$s</string>
+    <string name="combov2_short_status_alert">Hişyarî: %s</string>
+    <string name="combov2_automatic_reservoir_entry">Guhertina depoya însulînê bixweber nas bike û tomar bike</string>
+    <string name="combov2_automatic_battery_entry">Guhertina bateriyê bixweber nas bike û tomar bike</string>
+    <string name="combov2_timezone_changed">Herêma demê hate guhertin</string>
+    <string name="combov2_datetime_changed">Dîrok û/an dem hate guhertin</string>
+    <string name="combov2_dst_started">Dema rojê ya dirêjkirî (DST) dest pê kir</string>
+    <string name="combov2_dst_ended">Dema rojê ya dirêjkirî (DST) qediya</string>
+    <string name="combov2_cannot_connect_pump_error_observed">Girêdana bi pompê re ne gengaz e, ji ber ku pompayê çewtiyek ragihand. Bikarhêner divê çewtiyê çareser bike û paşê 5 deqe bisekine an li bişkoja Nûkirinê ya di tabloya ajokerê de bitikîne.</string>
+    <string name="combov2_refresh_pump_status_after_error">Piştî ku pompayê çewtiyek ragihand, rewşa pompê tê nûvekirin</string>
+    <string name="combov2_go_back">Vegere</string>
+    <string name="combov2_cannot_pair_driver_not_initialized_explanation">Cotkirin ne gengaz e, ji ber ku ajoker nehatiye destpêkirin. Ev bi gelemperî ji ber ku destûrên Bluetooth yên pêwîst nehatine dayîn çêdibe. Vegere, destûrên Bluetooth bide û paşê dîsa cotkirinê biceribîne.</string>
+    <string name="combov2_bluetooth_disabled">Ajoker nayê destpêkirin — Bluetooth neçalak e</string>
+    <string name="combov2_bluetooth_not_supported">Ajoker nayê xebitandin — ev cîhaz piştgirî nade Bluetooth</string>
+</resources>

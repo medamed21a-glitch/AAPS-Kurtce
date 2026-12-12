@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dst_in_24h_warning">Di nav 24 saetan an kêmtir de dê saeta rojê biguhere</string>
+    <string name="dst_loop_disabled_warning">Saeta rojê di kêmtirî 3 saetan berê de guherî — Loop-a girtî neçalak e</string>
+    <string name="disk_full">Ji depoya hundirîn herî kêm %1$d MB vala bike! Loop neçalak e!</string>
+    <string name="application_expired">Sepan qediya</string>
+    <string name="running_invalid_version">Me dît ku guhertoyeke nederbasdar dixebitî. Loop neçalak e!</string>
+    <string name="versionavailable">Guhertoya %1$s berdest e</string>
+    <string name="version_expire">Guhertoya %1$s dê di %2$s de biqede û bibe moda LGS</string>
+    <string name="recalculated_data_used">Daneyên ji nû ve hesabkirî hatin bikaranîn</string>
+    <string name="bg_too_close">Nirxên glukozê pir nêzî hev in:\n%1$s\n%2$s</string>
+    <string name="a11y_bg_quality_recalculated">ji nû ve hesabkirî</string>
+    <string name="a11y_bg_quality_doubles">tomarên dubare</string>
+    <string name="a11y_bg_quality_flat">Daneyên bêguherî. Dibe ku çewt bin</string>
+    <string name="limitingextendedbolus">Bolusa dirêjkirî li %1$.1f U tê sînordarkirin ji ber %2$s</string>
+    <string name="limitingcarbs">Karbohîdrat li %1$d g tê sînordarkirin ji ber %2$s</string>
+    <string name="safety">Ewlehî</string>
+    <string name="pumpisnottempbasalcapable">Pompa nikare bazala demkî bide</string>
+    <string name="closed_loop_disabled_on_dev_branch">Guhertoya pêşvebirinê dixebite. Loop-a girtî neçalak e.</string>
+    <string name="closed_loop_disabled_with_eb">Ji ber ku bolusa dirêjkirî dixebite, Loop-a girtî neçalak e</string>
+    <string name="smbalwaysdisabled">SMB herdem û piştî karbohîdratan neçalak e, ji ber ku çavkaniya glukozê ya çalak parzûna pêşketî piştgirî nake</string>
+    <string name="smbnotallowedinopenloopmode">Di moda Loop-a vekirî de SMB nayê destûrkirin</string>
+    <string name="maxvalueinpreferences">nirxa herî zêde di vebijêrkan de</string>
+    <string name="hardlimit">sînorê hişk</string>
+    <string name="completed_well_done">Qediya, gelek baş!</string>
+    <string name="not_completed_yet">Hêj neqediya</string>
+    <string name="time_elapsed">Dema derbasbûyî</string>
+    <string name="hasbgdata">Ji çavkaniya hilbijartî daneyên glukozê hene</string>
+    <string name="synchaswritepermission">Xizmeta hevdemkirinê destûra nivîsandinê heye</string>
+    <string name="loopenabled">Loop çalak e</string>
+    <string name="apsselected">APS hatiye hilbijartin</string>
+    <string name="closedmodeenabled">Moda girtî çalak e</string>
+    <string name="description_objectives">Bernameya fêrbûnê</string>
+    <string name="doyouwantresetstart">Tu dixwazî destpêka armancê ji nû ve saz bikî? Dibe ku pêşketina xwe winda bikî.</string>
+    <string name="objectives_button_unfinish">Rewşa qedandinê ji nû ve saz bike</string>
+    <string name="objectives_button_unstart">Rewşa destpêkirinê ji nû ve saz bike</string>
+    <string name="bg_doubled_lgs">Ji ber nirxên dubare di çavkaniya glukozê de, moda LGS çalak e</string>
+</resources>
