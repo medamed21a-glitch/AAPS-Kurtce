@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Temel Butonlar ve Menüler -->
     <string name="next">Pêşve</string>
     <string name="set">Danîn</string>
     <string name="select">Hilbijartin</string>
@@ -7,4 +8,18 @@
     <string name="ok">Baş e</string>
     <string name="yes">Erê</string>
     <string name="no">Na</string>
+    <string name="close">Girtin</string>
+    <string name="save">Tomar kirin</string>
+    
+    <!-- Ana Menü ve Ayarlar -->
+    <string name="settings">Eyar</string>
+    <string name="main_menu">Sernav</string>
+    <string name="careportal">Lênihêrîn</string>
+    <string name="about">Derbarê</string>
+    <string name="language">Ziman</string>
+    
+    <!-- Temel Tıbbi Terimler (Örnek) -->
+    <string name="insulin">Însulîn</string>
+    <string name="carbs">Karbohîdrat</string>
+    <string name="glucose">Glukoz</string>
 </resources>
