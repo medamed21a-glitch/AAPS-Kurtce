@@ -129,11 +129,7 @@ interface Config {
      */
     val platform: AppPlatform
 
-    /**
-     * Whether AAPS can be shown in a language of its own, other than the phone's. Android gives apps their own
-     * language from Android 13 on; on Android 12 AAPS follows the phone, and the language setting is hidden.
-     * True where the app sets its text language itself (iOS, desktop).
-     */
+    /** Whether AAPS can be shown in a language of its own, other than the phone's. */
     val supportsAppLanguage: Boolean get() = true
     val APPLICATION_ID: String
     val DEBUG: Boolean

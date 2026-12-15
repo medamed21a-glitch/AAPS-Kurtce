@@ -18,9 +18,8 @@ import java.util.Locale
 /**
  * Text from the app's resources.
  *
- * They are in the language picked in AAPS: on Android 13 and newer `MainApp` gives it to Android as this app's
- * language, and Android applies it to the whole app, also to the application context used here. On Android 12
- * there are no app languages, and AAPS follows the phone's language.
+ * They are in the language picked in AAPS. `MainApp` applies it through AppCompat on all supported Android
+ * versions; on Android 13 and newer AppCompat delegates to Android's per-app language support.
  */
 @ContributesBinding(AppScope::class)
 @SingleIn(AppScope::class)

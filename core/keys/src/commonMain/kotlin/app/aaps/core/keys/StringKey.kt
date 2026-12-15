@@ -86,7 +86,7 @@ enum class StringKey(
             "zh_CN" to "简体中文"
         ),
         defaultedBySM = true,
-        // Android 12 has no app languages: AAPS follows the phone there
+        // Hide this choice only on platforms where AAPS cannot apply an app-specific locale.
         visibility = ElementVisibility { it.supportsAppLanguage }
     ),
     // Not the patient: the person using THIS phone. It names this AAPS instance (export file names,

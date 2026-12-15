@@ -53,8 +53,8 @@ class ConfigImpl(
     override val PLATFORM: String = "Android"
     override val platform: AppPlatform = AppPlatform.Android
 
-    // App languages (LocaleManager) came with Android 13; see MainApp.applyAppLanguage
-    override val supportsAppLanguage: Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+    // AppCompat applies the selected app language on all supported Android versions.
+    override val supportsAppLanguage: Boolean = true
     override val VERSION: String = BuildConfig.VERSION
     override val APPLICATION_ID: String = BuildConfig.APPLICATION_ID
     override val DEBUG = BuildConfig.DEBUG

@@ -1,7 +1,6 @@
 package app.aaps
 
 import android.app.Application
-import android.app.LocaleManager
 import android.bluetooth.BluetoothDevice
 import android.content.Intent
 import android.content.IntentFilter
@@ -11,6 +10,8 @@ import android.os.Build
 import android.os.Handler
 import android.os.HandlerThread
 import android.os.LocaleList
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.ProcessLifecycleOwner
 import androidx.work.Configuration
 import app.aaps.core.data.configuration.Constants
@@ -414,30 +415,27 @@ class MainApp : Application(), MetroMemberInjector, MetroViewModelFactoryOwner, 
     }
 
     /**
-     * Gives Android the language picked in AAPS as this app's language (Android 13 and newer). Android then shows
-     * the whole app in it - every screen, the notifications, the widget - and keeps the default locale on it, so
-     * numbers and dates are formatted in it too.
+     * Gives AndroidX the language picked in AAPS as this app's language on every supported Android version.
+     * Android then shows the whole app in it and keeps the default locale on it, so numbers and dates are formatted
+     * in it too.
      *
      * AAPS used to move the default locale itself. Android sets the default locale back from the app's resources
      * on many configuration updates, often without calling [onConfigurationChanged], so a Czech AAPS on an English
      * phone showed "4.5" instead of "4,5" after its alarm screen had been shown.
      *
-     * Android 12 has no app languages: there AAPS follows the phone's language, and the setting is hidden. In simple
-     * mode the effective language preference is Kurmancî. Nothing is sent when Android has this language already.
+     * Android 12 and earlier have no platform app-language setting, so AppCompat applies the locale to activities.
+     * In simple mode the effective language preference is Kurmancî. Nothing is sent when this language is already set.
      */
     private fun applyAppLanguage() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
         val tag = appLanguageTag(preferences.get(StringKey.GeneralLanguage))
-        val wanted = tag?.let { LocaleList.forLanguageTags(it) } ?: LocaleList.getEmptyLocaleList()
-        val localeManager = getSystemService(LocaleManager::class.java)
-        if (localeManager.applicationLocales == wanted) return
+        val wanted = tag?.let { LocaleListCompat.forLanguageTags(it) } ?: LocaleListCompat.getEmptyLocaleList()
+        if (AppCompatDelegate.getApplicationLocales() == wanted) return
         aapsLogger.debug(LTag.CORE, "App language: ${tag ?: "the phone's"}")
-        localeManager.applicationLocales = wanted
+        AppCompatDelegate.setApplicationLocales(wanted)
     }
 
-    /** A change of the AAPS language or of Simple mode goes to Android. What follows is in [onConfigurationChanged]. */
+    /** A change of the AAPS language or of Simple mode goes to AppCompat. What follows is in [onConfigurationChanged]. */
     private fun followLanguage() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
         appScope.launch {
             merge(preferences.observe(StringKey.GeneralLanguage), preferences.observe(BooleanKey.GeneralSimpleMode))
                 .map { appLanguageTag(preferences.get(StringKey.GeneralLanguage)) }
