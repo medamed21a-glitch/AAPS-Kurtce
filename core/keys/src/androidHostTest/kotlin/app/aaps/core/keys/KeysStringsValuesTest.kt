@@ -31,6 +31,13 @@ class KeysStringsValuesTest {
     }
 
     @Test
+    fun `Arabic is found by its language code`() {
+        assertThat(StringKey.GeneralLanguage.entries["ar"]).isEqualTo(TextRef.Literal("العربية"))
+        assertThat(KeysStringsValues.textOf("lang_default", "ar")).isEqualTo("لغة النظام الافتراضية")
+        assertThat(KeysStringsValues.textOf("lang_default", "ar-SA")).isEqualTo("لغة النظام الافتراضية")
+    }
+
+    @Test
     fun `Hebrew is found by its current language code`() {
         assertThat(KeysStringsValues.textOf("lang_default", "he")).isEqualTo("ברירת המחדל של המערכת")
         assertThat(KeysStringsValues.textOf("lang_default", "he-IL")).isEqualTo("ברירת המחדל של המערכת")

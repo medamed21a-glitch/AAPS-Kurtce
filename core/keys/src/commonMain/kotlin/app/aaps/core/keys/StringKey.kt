@@ -75,6 +75,7 @@ enum class StringKey(
             "sv" to "Svenska",
             "tr" to "Türkçe",
             "el" to "Ελληνικά",
+            "ar" to "العربية",
             "bg" to "Български",
             "ru" to "Русский",
             "he" to "עברית",

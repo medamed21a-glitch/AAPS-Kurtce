@@ -181,4 +181,36 @@
     <string name="omnipod_common_command_not_sent">لم يتم إرسال الأمر</string>
     <string name="omnipod_common_command_not_received_by_the_pod">لم يتم استلام الأمر بواسطة المضخة اللاصقة</string>
     <string name="omnipod_common_unknown">حالة الأمر غير معروفة</string>
+    <plurals name="omnipod_common_minutes">
+        <item quantity="zero">%1$d دقيقة</item>
+        <item quantity="one">%1$d دقيقة</item>
+        <item quantity="two">%1$d دقيقتان</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="many">%1$d دقيقة</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="omnipod_common_hours">
+        <item quantity="zero">%1$d ساعة</item>
+        <item quantity="one">%1$d ساعة</item>
+        <item quantity="two">%1$d ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="many">%1$d ساعة</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
+    <plurals name="omnipod_common_days">
+        <item quantity="zero">%1$d يوم</item>
+        <item quantity="one">%1$d يوم</item>
+        <item quantity="two">%1$d يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يومًا</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <plurals name="omnipod_common_pod_alerts">
+        <item quantity="zero">تنبيهات الحاضنة: %1$s</item>
+        <item quantity="one">تنبيه الحاضنة: %1$s</item>
+        <item quantity="two">تنبيهان للحاضنة: %1$s</item>
+        <item quantity="few">تنبيهات الحاضنة: %1$s</item>
+        <item quantity="many">تنبيهًا للحاضنة: %1$s</item>
+        <item quantity="other">تنبيه الحاضنة: %1$s</item>
+    </plurals>
 </resources>

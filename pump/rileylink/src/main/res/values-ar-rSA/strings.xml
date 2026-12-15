@@ -67,4 +67,20 @@
     <string name="rileylink_pair">إقران RileyLink</string>
     <string name="rileylink_pair_success">تم إقران RileyLink بنجاح</string>
     <string name="rileylink_config_reset">إعادة تعيين تكوين RileyLink</string>
+    <plurals name="duration_days">
+        <item quantity="zero">%1$d يوم</item>
+        <item quantity="one">%1$d يوم</item>
+        <item quantity="two">%1$d يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يومًا</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="zero">%1$d ساعة</item>
+        <item quantity="one">%1$d ساعة</item>
+        <item quantity="two">%1$d ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="many">%1$d ساعة</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
 </resources>

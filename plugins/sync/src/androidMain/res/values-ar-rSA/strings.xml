@@ -320,4 +320,5 @@
     <string name="a11y_otp_qr_code">رمز الاستجابة السريعة QR لإعداد كلمة المرور لمرة واحدة</string>
     <string name="permission_sms_title">الرسائل القصيرة (SMS)</string>
     <string name="permission_sms_description">يحتاج التطبيق إلى إذن الرسائل القصيرة للتحكم عن بعد عبر الرسائل النصية</string>
+    <string name="authorized_clients_secret_not_stored">تعذر على هذا الهاتف حفظ سر الاقتران، لذلك لم تتم إضافة الجهاز العميل. لن يعمل رمز PIN أو رمز QR الخاص به. راجع سجل AAPS لمعرفة التفاصيل.</string>
 </resources>
