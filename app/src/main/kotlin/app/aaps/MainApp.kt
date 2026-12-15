@@ -422,12 +422,12 @@ class MainApp : Application(), MetroMemberInjector, MetroViewModelFactoryOwner, 
      * on many configuration updates, often without calling [onConfigurationChanged], so a Czech AAPS on an English
      * phone showed "4.5" instead of "4,5" after its alarm screen had been shown.
      *
-     * Android 12 has no app languages: there AAPS follows the phone's language, and the setting is hidden. Simple
-     * mode follows the phone too. Nothing is sent when Android has this language already.
+     * Android 12 has no app languages: there AAPS follows the phone's language, and the setting is hidden. In simple
+     * mode the effective language preference is Kurmancî. Nothing is sent when Android has this language already.
      */
     private fun applyAppLanguage() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
-        val tag = appLanguageTag(preferences.get(StringKey.GeneralLanguage), preferences.get(BooleanKey.GeneralSimpleMode))
+        val tag = appLanguageTag(preferences.get(StringKey.GeneralLanguage))
         val wanted = tag?.let { LocaleList.forLanguageTags(it) } ?: LocaleList.getEmptyLocaleList()
         val localeManager = getSystemService(LocaleManager::class.java)
         if (localeManager.applicationLocales == wanted) return
@@ -440,7 +440,7 @@ class MainApp : Application(), MetroMemberInjector, MetroViewModelFactoryOwner, 
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
         appScope.launch {
             merge(preferences.observe(StringKey.GeneralLanguage), preferences.observe(BooleanKey.GeneralSimpleMode))
-                .map { appLanguageTag(preferences.get(StringKey.GeneralLanguage), preferences.get(BooleanKey.GeneralSimpleMode)) }
+                .map { appLanguageTag(preferences.get(StringKey.GeneralLanguage)) }
                 .distinctUntilChanged()
                 .drop(1)
                 .collect { applyAppLanguage() }

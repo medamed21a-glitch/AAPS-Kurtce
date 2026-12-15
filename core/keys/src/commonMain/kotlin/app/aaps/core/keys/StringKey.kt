@@ -47,7 +47,7 @@ enum class StringKey(
     ),
     GeneralLanguage(
         key = "language",
-        defaultValue = "default",
+        defaultValue = "ku",
         // Not translated on purpose: a user who selected a language they cannot read must still be able
         // to find this setting and their own language. Each language is written in that language.
         title = TextRef.Literal("Language"),

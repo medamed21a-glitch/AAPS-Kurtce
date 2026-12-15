@@ -25,6 +25,11 @@ class KeysStringsValuesTest {
     }
 
     @Test
+    fun `Kurmancî is the first-install language`() {
+        assertThat(StringKey.GeneralLanguage.defaultValue).isEqualTo("ku")
+    }
+
+    @Test
     fun `Kurdish languages are included in the language list`() {
         assertThat(StringKey.GeneralLanguage.entries["ckb"]).isEqualTo(TextRef.Literal("Soranî"))
         assertThat(StringKey.GeneralLanguage.entries["ku"]).isEqualTo(TextRef.Literal("Kurmancî"))
